@@ -1,65 +1,73 @@
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-</div>
+<h1 align="center">Hi, I'm Mahmut Can Özgan 👋</h1>
 
-<div id="badges" align="center">
-  <a href="https://www.linkedin.com/in/mahmut-can-%C3%B6zgan/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  <a href="https://stackoverflow.com/users/17900351/can-%c3%96zgan">
-    <img src="https://img.shields.io/badge/Stackoverflow-red?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stackoverflow Badge"/>
-  </a>
-  <a href="https://twitter.com/canozganjs">
-    <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter Badge"/>
-  </a>
-</div>
+<p align="center">
+  <b>Software Engineer from Ankara, Turkey</b><br/>
+  I build web products with TypeScript, React and Next.js — and open-source machine learning tools in Rust 🦀
+</p>
 
-<div id="badges" align="center">
-    <img src="https://komarev.com/ghpvc/?username=Mahmutcano&style=flat-square&color=blue" alt=""/>
-    <a href="https://github.com/Mahmutcano"><img src="https://img.shields.io/github/license/Mahmutcano/github-profile-views-counter.svg?style=flat-square" alt="License"></a>
-</div>
-
+<p align="center">
+  <a href="https://www.linkedin.com/in/mahmut-can-%C3%B6zgan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://x.com/canozganjs"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="https://stackoverflow.com/users/17900351/can-%c3%96zgan"><img src="https://img.shields.io/badge/Stack%20Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Mahmutcano&style=for-the-badge&color=0e75b6&label=Profile+views" alt="Profile views"/>
+</p>
 
 ---
 
-### :man_technologist: About Me 
+## 🦀 Featured: [learnkit](https://github.com/Mahmutcano/learnkit)
 
-I am a Frontend Developer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from Turkey.
+**scikit-learn's workflow, in Rust.** Pipelines, preprocessing, cross-validation, grid search and metrics with the API Python developers already know — pure Rust, and tested to give the same results as scikit-learn.
 
-- :telescope: I’m working as a Software Engineer and contributing to frontend and backend for building web applications.
+```rust
+let model = Pipeline::new()
+    .transform("scale", StandardScaler::new())
+    .estimator("clf", LogisticRegression::new());
 
-- :seedling: Exploring Technical Content Writing.
+let mut search = GridSearchCV::new(model, ParamGrid::new().add("clf__c", [0.1, 1.0, 10.0]));
+search.fit(x.view(), y.view())?;
+```
 
-- :zap: In my free time, I solve problems on freeCodeCamp and read tech articles.
+<p>
+  <a href="https://github.com/Mahmutcano/learnkit"><img src="https://img.shields.io/github/stars/Mahmutcano/learnkit?style=social" alt="Stars"/></a>
+  <img src="https://img.shields.io/badge/license-MIT%20%7C%20Apache--2.0-blue" alt="License"/>
+  <img src="https://img.shields.io/badge/status-early%20release-orange" alt="Status"/>
+</p>
 
-- :mailbox:How to reach me: [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/mahmut-can-%C3%B6zgan/)
+⭐ A star helps the project grow — and contributors are very welcome!
 
 ---
 
-### :hammer_and_wrench: Languages and Tools :
+## 🚀 Recent projects
 
-<div>
-    <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-      <img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" title="Typescript" alt="Typescript" width="40" height="40"/>&nbsp;
-        <img src="https://github.com/devicons/devicon/blob/master/icons/babel/babel-original.svg" title="Babel" alt="Babel" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/sass/sass-original.svg" title="Sass" alt="Sass" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/bootstrap/bootstrap-original.svg" title="Bootstrap" alt="Babel" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/tailwindcss/tailwindcss-original-wordmark.svg" title="Tailwind" alt="Tailwind" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/npm/npm-original-wordmark.svg" title="Npm" alt="Npm" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/redux/redux-original.svg" title="Redux" alt="Redux " width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/vuejs/vuejs-original-wordmark.svg" title="Vue" alt="Vue" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/php/php-original.svg" title="PHP" alt="PHP" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/laravel/laravel-plain-wordmark.svg" title="Laravel" alt="Laravel" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL"  alt="MySQL" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original-wordmark.svg" title="Vs" **alt="Vs" width="40" height="40"/></div>
-    <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/></div>
-    
+| Project | What it is | Stack |
+|---|---|---|
+| [**learnkit**](https://github.com/Mahmutcano/learnkit) | scikit-learn style machine learning library for Rust | Rust |
+| [**energy**](https://github.com/Mahmutcano/energy) | Industrial energy monitoring (SCADA) platform using the IEC 60870-5-104 protocol | TypeScript |
+| [**kesit**](https://github.com/Mahmutcano/kesit) | Motion Studio: turn a script into a motion video in one click, with AI | JavaScript |
+| [**realtimeai**](https://github.com/Mahmutcano/realtimeai) | AI video generator with authentication and subscriptions (Clerk, Stripe) | Next.js · TypeScript |
+| [**feedback-sdk**](https://github.com/Mahmutcano/feedback-sdk) | Drop-in cookie consent and feedback widgets | Vue.js |
+
 ---
 
-### :fire: My Stats :
-  [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=Mahmutcano&theme=vue-dark&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
+## 🛠️ Tech stack
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,redux,tailwind,sass&perline=8" alt="Frontend"/><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,php,laravel,rust,postgres,mysql,mongodb,redis&perline=8" alt="Backend"/><br/>
+  <img src="https://skillicons.dev/icons?i=firebase,git,github,vscode&perline=8" alt="Tools"/>
+</p>
 
+---
+
+## 📊 GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Mahmutcano&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</p>
+
+---
+
+<p align="center">
+  <b>Currently:</b> growing <a href="https://github.com/Mahmutcano/learnkit">learnkit</a> into the go-to toolkit for machine learning in Rust.<br/>
+  Want to collaborate or contribute? Open an issue or reach out on <a href="https://www.linkedin.com/in/mahmut-can-%C3%B6zgan/">LinkedIn</a>.
+</p>
