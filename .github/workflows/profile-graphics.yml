@@ -1,6 +1,7 @@
 # Builds the animated graphics shown in the profile README:
 #  - a 3D city of your contribution squares
 #  - a snake that eats your contribution squares
+#  - the GitHub stats and languages cards
 # The images are published to the `output` branch so `main` stays clean.
 name: Profile graphics
 
@@ -34,6 +35,11 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+
+      - name: Stats and languages cards
+        run: python3 scripts/profile_cards.py "${{ github.repository_owner }}" dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Collect images
         run: cp profile-3d-contrib/*.svg dist/
