@@ -34,6 +34,9 @@ query($login: String!, $cursor: String) {
 }
 """
 
+# Markup and tooling files that say little about the languages someone writes.
+IGNORED = {"HTML", "CSS", "SCSS", "Dockerfile", "Shell", "Batchfile", "Makefile", "Procfile"}
+
 FONT = "'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif"
 BG = """
   <defs>
@@ -77,12 +80,16 @@ def collect(token, login):
         if not page["pageInfo"]["hasNextPage"]:
             break
         cursor = page["pageInfo"]["endCursor"]
+    # Every repository counts equally: its language mix is split into shares
+    # that add up to 1, so one very large repository cannot dominate the card.
     langs = {}
     for repo in repos:
-        for e in repo["languages"]["edges"]:
+        edges = [e for e in repo["languages"]["edges"] if e["node"]["name"] not in IGNORED]
+        repo_total = sum(e["size"] for e in edges)
+        for e in edges:
             name = e["node"]["name"]
-            size, color = langs.get(name, (0, e["node"]["color"] or "#888888"))
-            langs[name] = (size + e["size"], color)
+            share, color = langs.get(name, (0.0, e["node"]["color"] or "#888888"))
+            langs[name] = (share + e["size"] / repo_total, color)
     cc = user["contributionsCollection"]
     return {
         "stars": sum(r["stargazerCount"] for r in repos),

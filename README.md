@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mahmut-can-%C3%B6zgan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://x.com/canozganjs"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="https://x.com/canozgandev"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
   <a href="https://stackoverflow.com/users/17900351/can-%c3%96zgan"><img src="https://img.shields.io/badge/Stack%20Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
   <img src="https://komarev.com/ghpvc/?username=Mahmutcano&style=for-the-badge&color=1d4a5c&label=Profile+views" alt="Profile views"/>
 </p>
@@ -128,11 +128,7 @@ I like turning complex things into simple, useful products — whether that's mo
   <img src="https://streak-stats.demolab.com?user=Mahmutcano&theme=tokyonight&hide_border=true&background=0B1622&ring=38BDF8&fire=A78BFA&currStreakLabel=38BDF8" alt="GitHub streak"/>
 </p>
 
-## 🟩 Contribution calendar
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/1d4a5c/Mahmutcano" width="100%" alt="Contribution calendar"/>
-</p>
+## 🐍 Contribution snake
 
 <p align="center">
   <picture>
