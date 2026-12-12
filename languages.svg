@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="421" height="201" viewBox="0 0 421 201">
+  <style>
+    .t{font:700 20px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#e2e8f0}
+    .l{font:500 15px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#94a3b8}
+    .v{font:700 22px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#ffffff}
+    .s{font:600 13px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#cbd5e1}
+    .row{animation:in .6s ease-out both}
+    @keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+  </style>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1622"/><stop offset="1" stop-color="#1d4a5c"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="420" height="200" rx="14" fill="url(#bg)" stroke="#38bdf8" stroke-opacity="0.25"/>
+<text x="24" y="38" class="t">Most used languages</text><clipPath id="r"><rect x="24" y="56" width="372" height="10" rx="5"/></clipPath><g clip-path="url(#r)"><rect x="24.00" y="56" width="237.68" height="10" fill="#f1e05a"/><rect x="261.68" y="56" width="70.91" height="10" fill="#3178c6"/><rect x="332.58" y="56" width="22.48" height="10" fill="#dea584"/><rect x="355.06" y="56" width="12.76" height="10" fill="#4F5D95"/><rect x="367.82" y="56" width="8.26" height="10" fill="#f7523f"/><rect x="376.08" y="56" width="7.41" height="10" fill="#3572A5"/><rect x="383.49" y="56" width="7.30" height="10" fill="#7355dd"/><rect x="390.79" y="56" width="5.21" height="10" fill="#41b883"/></g><g class="row" style="animation-delay:0.00s"><circle cx="30" cy="95" r="6" fill="#f1e05a"/><text x="44" y="100" class="s">JavaScript <tspan fill="#94a3b8">63.9%</tspan></text></g><g class="row" style="animation-delay:0.08s"><circle cx="220" cy="95" r="6" fill="#3178c6"/><text x="234" y="100" class="s">TypeScript <tspan fill="#94a3b8">19.1%</tspan></text></g><g class="row" style="animation-delay:0.16s"><circle cx="30" cy="121" r="6" fill="#dea584"/><text x="44" y="126" class="s">Rust <tspan fill="#94a3b8">6.0%</tspan></text></g><g class="row" style="animation-delay:0.24s"><circle cx="220" cy="121" r="6" fill="#4F5D95"/><text x="234" y="126" class="s">PHP <tspan fill="#94a3b8">3.4%</tspan></text></g><g class="row" style="animation-delay:0.32s"><circle cx="30" cy="147" r="6" fill="#f7523f"/><text x="44" y="152" class="s">Blade <tspan fill="#94a3b8">2.2%</tspan></text></g><g class="row" style="animation-delay:0.40s"><circle cx="220" cy="147" r="6" fill="#3572A5"/><text x="234" y="152" class="s">Python <tspan fill="#94a3b8">2.0%</tspan></text></g><g class="row" style="animation-delay:0.48s"><circle cx="30" cy="173" r="6" fill="#7355dd"/><text x="44" y="178" class="s">C# <tspan fill="#94a3b8">2.0%</tspan></text></g><g class="row" style="animation-delay:0.56s"><circle cx="220" cy="173" r="6" fill="#41b883"/><text x="234" y="178" class="s">Vue <tspan fill="#94a3b8">1.4%</tspan></text></g></svg>
